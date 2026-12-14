@@ -4,7 +4,7 @@ Protótipo estático de referência técnica para as equipes de suporte de TI da
 
 ## Navegação
 
-O atlas estelar principal tem cinco constelações: Sistemas, Procedimentos, Contatos, Ferramentas e Comunicados. Ao selecionar uma categoria, os subtemas aparecem como estrelas interativas na órbita externa. Na visão geral e nas categorias o mapa ocupa o centro, sem listas de cards duplicadas. O painel de leitura aparece ao selecionar uma estrela ou pesquisar (abaixo do mapa no celular). As linhas representam relações de navegação, não topologia de rede ou dependências técnicas. O núcleo retorna ao início. A busca global pesquisa os 28 registros iniciais e ignora acentuação.
+O atlas estelar principal tem oito constelações: Sistemas, Procedimentos, Contatos, Ferramentas, Comunicados, Governança de TIC, Documentos e Monitoramento e indicadores. Ao selecionar uma categoria, os subtemas aparecem como estrelas interativas na órbita externa. Na visão geral e nas categorias o mapa ocupa o centro, sem listas de cards duplicadas. O painel de leitura aparece ao selecionar uma estrela ou pesquisar (abaixo do mapa no celular). As linhas representam relações de navegação, não topologia de rede ou dependências técnicas. O núcleo retorna ao início. A busca global pesquisa os 57 registros iniciais e ignora acentuação.
 
 ## Arquivos
 
@@ -17,7 +17,7 @@ Abra `index.html` em um navegador. Não há dependências externas, frameworks, 
 
 ## Manutenção
 
-Edite os artigos da seção `reference` no HTML. A classe `entry` identifica cada registro e o atributo `data-keywords` permite adicionar termos de pesquisa. O mapa deriva suas categorias e registros desse conteúdo; ao alterar a ordem dos registros, revise os rótulos curtos em `script.js`. Valide os procedimentos e as atribuições com a CIT antes da publicação institucional.
+Edite os artigos da seção `reference` no HTML. A classe `entry` identifica cada registro e o atributo `data-keywords` permite adicionar termos de pesquisa. O mapa deriva os registros do HTML. Para novos registros, use `data-short` para o rótulo orbital. Categorias com mais de sete tópicos são divididas em órbitas navegáveis. Valide os procedimentos e as atribuições com a CIT antes da publicação institucional.
 
 ## Segurança e publicação
 
@@ -30,3 +30,7 @@ A identidade visual é inspirada na referência do portal público da PGM; cores
 ## Validação
 
 Antes da homologação, testar navegação radial, busca, cópia de comandos, teclado, alto contraste, aumento de fonte e telas de diferentes tamanhos. Não há suíte de testes automatizados.
+
+## Referências documentais (v0.8)
+
+O catálogo de POPs, acessível por Procedimentos e Documentos, agrupa 13 códigos distintos em nove temas com referências e um tema (PGMChat) ainda sem título de POP identificado. Os títulos truncados na fonte são identificados como parciais. A repetição de POP042 foi consolidada. Não foram incorporados arquivos, links internos, contatos pessoais ou procedimentos não fornecidos. Validar a classificação da informação antes da divulgação externa.
