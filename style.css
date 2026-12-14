@@ -172,3 +172,20 @@ details[open].entry summary:after{content:"−"}
 @media(max-width:480px){.map-stage{width:100%;max-width:395px;min-height:0}.map-node,.map-stage.is-topic .map-node{width:26%;gap:3px;padding:0;font-size:.65rem}.map-node .node-orb{width:49px}.map-stage.is-topic .node-orb{width:43px}.map-node .node-label{padding:2px 4px;overflow-wrap:anywhere}.map-node small{font-size:.56rem}.map-core{width:32%;gap:3px}.map-stage.is-topic .map-core{width:28%}.map-core .core-label{font-size:.48rem;letter-spacing:.04em}.map-core strong{font-size:.91rem}.map-stage.is-topic .map-core strong{font-size:.72rem;overflow-wrap:anywhere}.map-core .core-hint{font-size:.54rem}.map-core svg{width:22px}.radial-shell{padding:15px 0 24px}.map-panel{padding:20px}.map-status{margin-top:9px}}
 @media(max-width:340px){.map-node .node-orb{width:42px}.map-stage.is-topic .node-orb{width:37px}.map-node,.map-stage.is-topic .map-node{font-size:.59rem}}
 @media(prefers-reduced-motion:reduce){.map-node .node-orb,.map-lines .star-ray{transition:none}}
+
+
+/* v0.8 — expansão do catálogo estelar */
+.map-stage.is-dense .map-node{width:23%;font-size:clamp(.68rem,1.15vw,.91rem)}
+.map-stage.is-dense .node-orb{width:clamp(46px,7vw,78px)}
+.map-stage[data-system=governance]{--star:#b4c7f1;--star-rgb:180,199,241}
+.map-stage[data-system=documents]{--star:#c1d6e8;--star-rgb:193,214,232}
+.map-stage[data-system=monitoring]{--star:#a5d8cf;--star-rgb:165,216,207}
+.orbit-paging{display:flex;align-items:center;justify-content:center;gap:14px;margin:17px auto 4px;font-size:.83rem;font-weight:600}
+.orbit-page{display:grid;place-items:center;width:36px;height:36px;border:1px solid #92c5e5;border-radius:50%;background:#243e68;color:#e6f4ff;font-size:1.1rem}
+.orbit-page:disabled{opacity:.35;cursor:default}
+.orbit-page:not(:disabled):hover{background:#b9def3;color:#162546}
+.radial-shell[data-mode=category] .orbit-paging{color:#c8e5f7}
+.pop-list{padding-left:1.3em;line-height:1.65;font-size:.93rem;color:var(--ink)}
+.pop-list li{margin-bottom:10px}
+.contrast .orbit-page{background:#000;color:#ffdf00;border-color:#fff}
+@media(max-width:480px){.map-stage.is-dense .map-node{width:25%;font-size:.59rem}.map-stage.is-dense .node-orb{width:40px}.map-stage.is-dense .node-count{font-size:.5rem}.map-stage.is-dense .node-label{padding:1px 3px}.map-stage.is-dense .map-core{width:27%}.map-stage.is-dense .map-core strong{font-size:.8rem}}
