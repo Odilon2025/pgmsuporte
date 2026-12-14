@@ -4,11 +4,11 @@ Protótipo estático de referência técnica para as equipes de suporte de TI da
 
 ## Navegação
 
-O mapa principal tem cinco órbitas: Sistemas, Procedimentos, Contatos, Ferramentas e Comunicados. Ao selecionar uma categoria, os subtemas passam a ocupar a órbita externa. O painel lateral (abaixo do mapa no celular) oferece leitura, links e cópia de comandos. O núcleo retorna ao início. A busca global pesquisa os 28 registros iniciais e ignora acentuação.
+O atlas estelar principal tem cinco constelações: Sistemas, Procedimentos, Contatos, Ferramentas e Comunicados. Ao selecionar uma categoria, os subtemas aparecem como estrelas interativas na órbita externa. Na visão geral e nas categorias o mapa ocupa o centro, sem listas de cards duplicadas. O painel de leitura aparece ao selecionar uma estrela ou pesquisar (abaixo do mapa no celular). As linhas representam relações de navegação, não topologia de rede ou dependências técnicas. O núcleo retorna ao início. A busca global pesquisa os 28 registros iniciais e ignora acentuação.
 
 ## Arquivos
 
-- `index.html`: estrutura, mapa e conteúdo de referência.
+- `index.html`: estrutura, atlas e conteúdo de referência.
 - `style.css`: identidade visual, desenho circular, responsividade e contraste.
 - `script.js`: navegação orbital, busca local, painel de leitura e cópia de comandos.
 - `README.md`: documentação.
