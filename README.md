@@ -4,7 +4,7 @@ Protótipo estático de referência técnica para as equipes de suporte de TI da
 
 ## Navegação
 
-O atlas estelar principal tem oito constelações: Sistemas, Procedimentos, Contatos, Ferramentas, Comunicados, Governança de TIC, Documentos e Monitoramento e indicadores. Ao selecionar uma categoria, os subtemas aparecem como estrelas interativas na órbita externa. Na visão geral e nas categorias o mapa ocupa o centro, sem listas de cards duplicadas. O painel de leitura aparece ao selecionar uma estrela ou pesquisar (abaixo do mapa no celular). As linhas representam relações de navegação, não topologia de rede ou dependências técnicas. O núcleo retorna ao início. A busca global pesquisa os 57 registros iniciais e ignora acentuação.
+O atlas estelar principal tem oito constelações: Sistemas, Procedimentos, Contatos, Ferramentas, Comunicados, Governança de TIC, Documentos e Monitoramento e indicadores. Ao selecionar uma categoria, os subtemas aparecem como estrelas interativas na órbita externa. Na visão geral e nas categorias o mapa ocupa o centro, sem listas de cards duplicadas. O painel de leitura aparece ao selecionar uma estrela ou pesquisar (abaixo do mapa no celular). As linhas representam relações de navegação, não topologia de rede ou dependências técnicas. O núcleo retorna ao início. A busca global pesquisa os 76 registros iniciais e ignora acentuação.
 
 ## Arquivos
 
@@ -34,3 +34,7 @@ Antes da homologação, testar navegação radial, busca, cópia de comandos, te
 ## Referências documentais (v0.8)
 
 O catálogo de POPs, acessível por Procedimentos e Documentos, agrupa 13 códigos distintos em nove temas com referências e um tema (PGMChat) ainda sem título de POP identificado. Os títulos truncados na fonte são identificados como parciais. A repetição de POP042 foi consolidada. Não foram incorporados arquivos, links internos, contatos pessoais ou procedimentos não fornecidos. Validar a classificação da informação antes da divulgação externa.
+
+## Catálogo de sistemas (v0.9)
+
+A relação principal segue os 20 nomes do índice apresentado, na mesma ordem, distribuídos em três órbitas (7 + 7 + 6). Referências complementares anteriormente catalogadas estão em Ferramentas → Serviços e recursos auxiliares. Não foram presumidos links ou atribuições. Os POPs de CAC/PIDE não identificam a versão do PIDE; a aplicabilidade ao sistema antigo ou novo deve ser confirmada.
