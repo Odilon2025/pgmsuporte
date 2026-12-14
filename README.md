@@ -1,33 +1,28 @@
-# PGM Suporte
+# PGM Suporte — Central de referência técnica
 
-Protótipo de portal de serviços de tecnologia para a Procuradoria Geral do Município de São Paulo (PGM-SP), com proposta de gestão pela Coordenadoria de Inovação Tecnológica (CIT).
+Protótipo estático de apoio ao trabalho das equipes de suporte de TI da Procuradoria Geral do Município de São Paulo. Não é portal de abertura de chamados nem canal oficial de atendimento.
 
-**Status:** desenvolvimento, não homologado. Não é um canal oficial de atendimento.
+## Arquivos
 
-## Executar
+- `index.html`: conteúdo e cinco seções (Sistemas, Procedimentos, Contatos, Ferramentas e Comunicados).
+- `style.css`: identidade visual proposta, layout responsivo e alto contraste.
+- `script.js`: busca local sem acentos, cópia de comandos e ajuste de fonte.
+- `README.md`: instruções de manutenção.
 
-Abra `index.html` em um navegador. Não há dependências, backend, formulários de coleta de dados ou chaves de API.
+Abra `index.html` em um navegador. Não há dependências, frameworks, backend, banco de dados, login, APIs ou integrações. A pesquisa é feita sobre o próprio conteúdo da página. Os comandos não são executados pelo site.
 
-## Escopo inicial
+## Manutenção
 
-- Catálogo de nove serviços, com pesquisa por palavras-chave.
-- Orientações e perguntas frequentes.
-- Links públicos para portais oficiais.
-- Layout responsivo, navegação por teclado, ajuste de tamanho do texto e opção de alto contraste.
-- Identidade visual inspirada no [portal público da PGM](https://prefeitura.sp.gov.br/web/procuradoria_geral/). As cores são propostas, não uma reprodução certificada do manual. A aplicação do brasão e logotipo oficiais requer validação conforme o [manual de identidade visual](https://prefeitura.sp.gov.br/web/comunicacao/w/manual_ident_visual/logo-secretarias).
+Edite os artigos ou procedimentos no HTML. Utilize a classe `entry` e, se necessário, o atributo `data-keywords` para facilitar a pesquisa. Valide o conteúdo com a CIT antes de tratá-lo como orientação institucional. Comunicados iniciais são lembretes demonstrativos, não avisos oficiais vigentes. A matriz de contatos é uma proposta por função, sem atribuições formalmente confirmadas.
 
-## Publicação
+## Segurança e publicação
 
-Para uma demonstração estática: Settings → Pages → Deploy from a branch → main → / (root). Não configurar o domínio municipal antes da autorização e da validação do ambiente de hospedagem.
+O repositório está público na data desta atualização. Não inclua informações internas, dados pessoais, credenciais, endereços restritos, registros de chamados ou inventário. Um repositório privado não torna automaticamente o site privado. Não configure o domínio municipal antes de autorização institucional.
 
-## Evolução para produção
+Para demonstração estática, se o plano e a visibilidade permitirem: Settings → Pages → Deploy from a branch → main → / (root).
 
-1. Validar escopo, identidade visual, acessibilidade e governança institucional.
-2. Migrar para repositório institucional privado e ambiente de homologação.
-3. Configurar autenticação Entra ID de tenant único e autorização no servidor.
-4. Integrar GLPI por backend institucional (sem credenciais no navegador).
-5. Integrar base de conhecimento, catálogo, sistemas e status dos serviços conforme permissões.
-6. Validar segurança, logs, privacidade, gestão de segredos, continuidade e operação.
-7. Solicitar DNS e HTTPS para `pgmsuporte.prefeitura.sp.gov.br` e validar incorporação no SharePoint, se aplicável.
+A identidade visual é uma proposta inspirada no [portal público da PGM](https://prefeitura.sp.gov.br/web/procuradoria_geral/); cores e eventual aplicação do brasão/logotipo oficial devem ser validadas conforme o manual institucional.
 
-Não publicar dados de inventário, usuários, chamados, endereços de serviços internos ou informações de processos neste repositório público.
+## Validação
+
+Antes da publicação institucional, testar navegação, pesquisa, cópia de comandos, teclado, alto contraste, tamanhos de tela e conteúdo dos procedimentos. Esta versão não possui testes automatizados.
