@@ -1,28 +1,32 @@
-# PGM Suporte — Central de referência técnica
+# PGM Suporte — mapa mental operacional
 
-Protótipo estático de apoio ao trabalho das equipes de suporte de TI da Procuradoria Geral do Município de São Paulo. Não é portal de abertura de chamados nem canal oficial de atendimento.
+Protótipo estático de referência técnica para as equipes de suporte de TI da PGM-SP. Não é um canal oficial de atendimento.
+
+## Navegação
+
+O mapa principal tem cinco órbitas: Sistemas, Procedimentos, Contatos, Ferramentas e Comunicados. Ao selecionar uma categoria, os subtemas passam a ocupar a órbita externa. O painel lateral (abaixo do mapa no celular) oferece leitura, links e cópia de comandos. O núcleo retorna ao início. A busca global pesquisa os 28 registros iniciais e ignora acentuação.
 
 ## Arquivos
 
-- `index.html`: conteúdo e cinco seções (Sistemas, Procedimentos, Contatos, Ferramentas e Comunicados).
-- `style.css`: identidade visual proposta, layout responsivo e alto contraste.
-- `script.js`: busca local sem acentos, cópia de comandos e ajuste de fonte.
-- `README.md`: instruções de manutenção.
+- `index.html`: estrutura, mapa e conteúdo de referência.
+- `style.css`: identidade visual, desenho circular, responsividade e contraste.
+- `script.js`: navegação orbital, busca local, painel de leitura e cópia de comandos.
+- `README.md`: documentação.
 
-Abra `index.html` em um navegador. Não há dependências, frameworks, backend, banco de dados, login, APIs ou integrações. A pesquisa é feita sobre o próprio conteúdo da página. Os comandos não são executados pelo site.
+Abra `index.html` em um navegador. Não há dependências externas, frameworks, banco de dados, backend, autenticação ou APIs. Com JavaScript desativado, o conteúdo permanece acessível como página convencional; os comandos podem ser selecionados manualmente.
 
 ## Manutenção
 
-Edite os artigos ou procedimentos no HTML. Utilize a classe `entry` e, se necessário, o atributo `data-keywords` para facilitar a pesquisa. Valide o conteúdo com a CIT antes de tratá-lo como orientação institucional. Comunicados iniciais são lembretes demonstrativos, não avisos oficiais vigentes. A matriz de contatos é uma proposta por função, sem atribuições formalmente confirmadas.
+Edite os artigos da seção `reference` no HTML. A classe `entry` identifica cada registro e o atributo `data-keywords` permite adicionar termos de pesquisa. O mapa deriva suas categorias e registros desse conteúdo; ao alterar a ordem dos registros, revise os rótulos curtos em `script.js`. Valide os procedimentos e as atribuições com a CIT antes da publicação institucional.
 
 ## Segurança e publicação
 
-O repositório está público na data desta atualização. Não inclua informações internas, dados pessoais, credenciais, endereços restritos, registros de chamados ou inventário. Um repositório privado não torna automaticamente o site privado. Não configure o domínio municipal antes de autorização institucional.
+Não inclua dados pessoais, credenciais, inventário, registros de chamados, endereços restritos ou informações internas. Repositório privado não torna automaticamente o site privado. Não configure domínio municipal sem autorização institucional.
 
 Para demonstração estática, se o plano e a visibilidade permitirem: Settings → Pages → Deploy from a branch → main → / (root).
 
-A identidade visual é uma proposta inspirada no [portal público da PGM](https://prefeitura.sp.gov.br/web/procuradoria_geral/); cores e eventual aplicação do brasão/logotipo oficial devem ser validadas conforme o manual institucional.
+A identidade visual é inspirada na referência do portal público da PGM; cores e eventual uso de logotipos oficiais ainda requerem validação institucional.
 
 ## Validação
 
-Antes da publicação institucional, testar navegação, pesquisa, cópia de comandos, teclado, alto contraste, tamanhos de tela e conteúdo dos procedimentos. Esta versão não possui testes automatizados.
+Antes da homologação, testar navegação radial, busca, cópia de comandos, teclado, alto contraste, aumento de fonte e telas de diferentes tamanhos. Não há suíte de testes automatizados.
